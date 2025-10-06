@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.example</groupId>
-    <artifactId>SkyrexioSelinide</artifactId>
+    <artifactId>SkyrexioSelenide</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
@@ -14,6 +14,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <testng.version>7.11.0</testng.version>
         <selenide.version>7.11.1</selenide.version>
+        <slf4j-simple.version>2.0.13</slf4j-simple.version>
     </properties>
 
     <dependencies>
@@ -22,6 +23,12 @@
             <artifactId>selenide</artifactId>
             <version>${selenide.version}</version>
             <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-simple</artifactId>
+            <version>${slf4j-simple.version}</version>
         </dependency>
 
         <dependency>
