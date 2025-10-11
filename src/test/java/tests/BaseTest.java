@@ -19,7 +19,6 @@ public class BaseTest {
     protected String username;
     protected String password;
 
-
     @BeforeMethod
     public void setUp() {
         Configuration.browser = "chrome";
@@ -33,8 +32,6 @@ public class BaseTest {
         tradingDiaryPage = new TradingDiaryPage();
         username = PropertyReader.getProperty("valid.username");
         password = PropertyReader.getProperty("valid.password");
-        System.out.println("DEBUG: Username from config: [" + username + "]");
-        System.out.println("DEBUG: Password from config: [" + password + "]");
     }
 
     @AfterMethod
